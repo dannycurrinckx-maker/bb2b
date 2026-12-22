@@ -1,15 +1,85 @@
-<!doctype html>
-<html lang="nl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DanYuZen Academy</title>
-<meta http-equiv="refresh" content="0; url=https://danyuzen-academy-api.onrender.com/">
-<link rel="canonical" href="https://danyuzen-academy-api.onrender.com/">
-<script>location.replace("https://danyuzen-academy-api.onrender.com/");</script>
-<style>body{font-family:system-ui,sans-serif;background:#f3eee3;color:#1d2a3a;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#9a5a26}</style>
-</head>
-<body>
-<p>De DanYuZen Academy is verhuisd. <a href="https://danyuzen-academy-api.onrender.com/">Ga naar de academy</a>.</p>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DanYuZen Academy | Even geduld</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e2620;--ink2:#17382f;--gold:#c9a45c;--gold2:#e6cf9a;--display:"Playfair Display",Georgia,serif;--body:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(1100px 560px at 80% 15%,#1f4a3d 0%,transparent 60%),linear-gradient(160deg,var(--ink) 0%,#0a1d18 100%);color:#fff;font-family:var(--body);line-height:1.6;font-size:17px;display:grid;place-items:center;padding:24px}
+.wrap{max-width:980px;width:100%;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 16px}
+h1{font-family:var(--display);font-size:clamp(32px,5vw,52px);line-height:1.15;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:19px;color:#d9e2dd;max-width:32em;margin:20px 0 26px}
+.bar{height:6px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden;max-width:420px}
+.bar i{display:block;height:100%;width:30%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold2));animation:run 1.6s ease-in-out infinite}
+@keyframes run{0%{margin-left:-30%}100%{margin-left:100%}}
+.status{margin:14px 0 0;color:#b9c7c0;font-size:15px;min-height:1.6em}
+.btn{display:none;margin-top:22px;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;background:var(--gold);color:var(--ink);box-shadow:0 10px 30px rgba(201,164,92,.35)}
+.btn.show{display:inline-block}
+.small{margin-top:26px;color:#98aaa2;font-size:13px;max-width:34em}
+.stage{perspective:1400px;display:grid;place-items:center;padding:18px 0 10px}
+.book{position:relative;width:var(--W);height:var(--H);transform-style:preserve-3d;--W:230px;--H:322px;--D:38px;animation:spin 9s linear infinite}
+@keyframes spin{from{transform:rotateX(-6deg) rotateY(0)}to{transform:rotateX(-6deg) rotateY(360deg)}}
+.cv{width:100%;height:100%;background:linear-gradient(180deg,#faf2e1,#efe0c0);color:#0e1b33;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:9% 7%;position:relative;overflow:hidden}
+.cv small{font-size:7.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;position:relative}
+.cv .ring{position:absolute;left:50%;top:60%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:5px solid rgba(14,27,51,.55);border-top-color:rgba(201,164,92,.9);border-left-color:rgba(201,164,92,.7)}
+.cv h2{font-family:var(--display);font-size:21px;line-height:1.15;margin:0;position:relative;letter-spacing:.02em}
+.cv h2 em{font-style:normal;color:#8e6b1f}
+.cv p{font-size:8px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin:0;position:relative}
+.cv b{font-size:10px;letter-spacing:.22em;position:relative}
+.face{position:absolute;backface-visibility:hidden}
+.front{inset:0;transform:translateZ(calc(var(--D)/2));box-shadow:inset 6px 0 10px -6px #0006;overflow:hidden;background:#0d1730}
+.front img{width:100%;height:100%;display:block;object-fit:cover}
+.backf{inset:0;transform:rotateY(180deg) translateZ(calc(var(--D)/2));background:linear-gradient(160deg,#14213d,#0d1730)}
+.spine{width:var(--D);height:var(--H);left:calc(50% - var(--D)/2);top:0;transform:rotateY(-90deg) translateZ(calc(var(--W)/2));background:linear-gradient(90deg,#08111f,#16284a 50%,#08111f);display:grid;place-items:center;overflow:hidden}
+.spine span{writing-mode:vertical-rl;transform:rotate(180deg);color:var(--gold);font-weight:700;font-size:10px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.pages{width:var(--D);height:calc(var(--H) - 10px);left:calc(50% - var(--D)/2);top:5px;transform:rotateY(90deg) translateZ(calc(var(--W)/2 - 3px));background:repeating-linear-gradient(0deg,#f7ecd6 0 2px,#e6d3ae 2px 3px)}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;text-align:center}.lead,.small{margin-left:auto;margin-right:auto}.bar{margin:0 auto}}
+@media (prefers-reduced-motion:reduce){.book{animation:none;transform:rotateY(-25deg)}.bar i{animation:none;width:100%}}
+</style></head><body>
+<main class="wrap">
+ <div>
+  <p class="eyebrow">DanYuZen Academy</p>
+  <h1>Even geduld, <em>de lessen worden opgestart.</em></h1>
+  <p class="lead">Dit duurt meestal een halve tot een hele minuut. Je gaat daarna vanzelf door naar de lessen. Je hoeft niets te doen.</p>
+  <div class="bar" role="progressbar" aria-label="Opstarten"><i></i></div>
+  <p class="status" id="st" aria-live="polite">Verbinding maken...</p>
+  <a class="btn" id="go" href="https://danyuzen-academy-api.onrender.com/">Open de lessen</a>
+  <p class="small">De lessen draaien op een eigen server die tussendoor slaapt om kosten te besparen. Alleen de eerste keer laden duurt even.</p>
+ </div>
+ <div class="stage"><div class="book">
+  <div class="face front"><div class="cv"><small>Een reis van discipline, strategie en doelbewustheid</small><div class="ring"></div><h2>VAN<br>ZWARTE GORDEL<br>TOT<br><em>DIRECTIEKAMER</em></h2><p>Krijgskunstprincipes voor modern leiderschap</p><b>DANNY CURRINCKX</b></div></div>
+  <div class="face backf"></div>
+  <div class="face spine"><span>Van zwarte gordel tot directiekamer &middot; Danny Currinckx</span></div>
+  <div class="face pages"></div>
+ </div></div>
+</main>
+<script>
+(function(){
+var TARGET="https://danyuzen-academy-api.onrender.com/",HEALTH="https://danyuzen-academy-api.onrender.com/health";
+var st=document.getElementById("st"),go=document.getElementById("go"),t0=Date.now(),done=false;
+function msg(t){st.textContent=t}
+function secs(){return Math.round((Date.now()-t0)/1000)}
+function leave(){if(done)return;done=true;msg("Klaar, je wordt doorgestuurd...");setTimeout(function(){location.replace(TARGET)},400)}
+function ping(){
+ var c=new AbortController(),to=setTimeout(function(){c.abort()},45000),s=Date.now();
+ return fetch(HEALTH+"?t="+s,{mode:"no-cors",cache:"no-store",signal:c.signal}).then(function(){clearTimeout(to);return Date.now()-s}).catch(function(){clearTimeout(to);return -1});
+}
+function loop(){
+ if(done)return;
+ ping().then(function(ms){
+  if(done)return;
+  if(ms>=0){
+   /* tweede controle: de server moet nu snel antwoorden */
+   ping().then(function(ms2){if(ms2>=0&&ms2<4000)leave();else{msg("Bijna klaar... ("+secs()+" s)");setTimeout(loop,2000)}});
+  }else{msg("De server wordt wakker... ("+secs()+" s)");setTimeout(loop,2500)}
+ });
+ if(secs()>75)go.className="btn show";
+}
+msg("De server wordt wakker...");loop();
+setTimeout(function(){go.className="btn show"},75000);
+})();
+</script>
+</body></html>
